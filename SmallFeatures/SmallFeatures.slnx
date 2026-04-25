@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../SmallFeaturesLib/SmallFeaturesLib.vcxproj" Id="03b09bf3-82af-4f56-9201-dafa29dfc882" />
+  <Project Path="../SmallFeaturesTest/SmallFeaturesTest.vcxproj" Id="a40b2ced-3847-406b-9157-829dc6883791" />
+  <Project Path="SmallFeatures.vcxproj" Id="5cdec3cb-7f6b-4871-af53-3b299d2ae084" />
+</Solution>
